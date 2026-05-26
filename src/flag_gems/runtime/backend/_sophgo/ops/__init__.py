@@ -59,7 +59,6 @@ from .rand_like import rand_like
 from .randn import randn
 from .randn_like import randn_like
 from .randperm import randperm
-from .resolve_conj import resolve_conj
 from .rms_norm import rms_norm
 from .scatter import scatter, scatter_
 from .select_scatter import select_scatter
@@ -152,7 +151,6 @@ __all__ = [
     "randn",
     "randn_like",
     "randperm",
-    "resolve_conj",
     "rms_norm",
     "scatter",
     "scatter_",
